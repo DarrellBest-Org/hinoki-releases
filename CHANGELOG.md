@@ -1,5 +1,25 @@
 # Changelog
 
+## 0.1.13
+
+- **Keyboard:** Ctrl+K Ctrl+S opens Keyboard Shortcuts, as in VS Code, and Ctrl+K chords open Hinoki's views:
+  H Project Map, K KannaCode, M Models, A Passwords, C Code Map, B Benchmarks. The Project Map board, the Code Map's
+  menu (Shift+F10) and side bar, and every model and server row's Edit and Remove buttons work from the keyboard.
+  Passwords, Benchmarks and the KannaCode view take the focus when they open.
+- **Debugging:** Start Debugging with no configuration offers the debuggers' ready configurations and Add
+  Configuration…; the open file's debuggers come first, and Add Configuration… brings launch.json to the front.
+- **Benchmarks:** a run started from the dashboard has a Stop button, Run benchmark offers the models already
+  benchmarked, and with no KannaCode checkout it says what it needs and lets you choose the folder.
+- **Chat attach:** Enter attaches the highlighted file or image (or the first one), even when pressed before the
+  search finishes, and a clipboard image is labelled by its name.
+- **Models & Servers:** a saved model API with no key says "no key", as the KannaCode view does.
+- **Smaller fixes:** one container with a deleted image no longer fails the whole Containers view, the Extensions
+  view says Loading… or that a section is empty, the status bar keeps the bell and panel toggle on screen at
+  narrow widths, Passwords' Lock stays locked while the master password is remembered and the palette offers only
+  Lock or Unlock, Create CLI Launcher says how it went, a small Code Map fills its PDF page, the Code Map's menu
+  stays beside its box and inside the map, replacing a Project Map board asks in a dialog with Keep the board, and a
+  wrapped release-notes bullet stays one item in the update offer.
+
 ## 0.1.12
 
 - **Report a Bug and Request a Feature** in the Help menu open a prefilled form on GitHub, with steps, what you
